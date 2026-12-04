@@ -1,0 +1,3154 @@
+[
+  {
+    "Sütun":"TransactionID",
+    "Grup":"Identifier",
+    "Açıklama":"Benzersiz işlem tanımlayıcısı",
+    "Python Veri Tipi (Örnek)":"int64",
+    "İstatistiksel Tür":"Tanımlayıcı",
+    "Rol":"Kimlik"
+  },
+  {
+    "Sütun":"isFraud",
+    "Grup":"Target",
+    "Açıklama":"Dolandırıcılık sınıfı",
+    "Python Veri Tipi (Örnek)":"int64",
+    "İstatistiksel Tür":"İkili hedef",
+    "Rol":"Hedef"
+  },
+  {
+    "Sütun":"TransactionDT",
+    "Grup":"Temporal",
+    "Açıklama":"Referans zamana göre zaman farkı",
+    "Python Veri Tipi (Örnek)":"int64",
+    "İstatistiksel Tür":"Zamansal",
+    "Rol":"Zamansal ayrım \/ Aday öznitelik"
+  },
+  {
+    "Sütun":"TransactionAmt",
+    "Grup":"Transaction Amount",
+    "Açıklama":"İşlem tutarı",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"ProductCD",
+    "Grup":"Product",
+    "Açıklama":"Ürün kategorisi",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"card1",
+    "Grup":"Card",
+    "Açıklama":"Ödeme kartı bilgileri",
+    "Python Veri Tipi (Örnek)":"int64",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"card2",
+    "Grup":"Card",
+    "Açıklama":"Ödeme kartı bilgileri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"card3",
+    "Grup":"Card",
+    "Açıklama":"Ödeme kartı bilgileri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"card4",
+    "Grup":"Card",
+    "Açıklama":"Ödeme kartı bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"card5",
+    "Grup":"Card",
+    "Açıklama":"Ödeme kartı bilgileri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"card6",
+    "Grup":"Card",
+    "Açıklama":"Ödeme kartı bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"addr1",
+    "Grup":"Address",
+    "Açıklama":"Adres bilgileri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"addr2",
+    "Grup":"Address",
+    "Açıklama":"Adres bilgileri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"dist1",
+    "Grup":"Distance",
+    "Açıklama":"Mesafe bilgileri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"dist2",
+    "Grup":"Distance",
+    "Açıklama":"Mesafe bilgileri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"P_emaildomain",
+    "Grup":"Email",
+    "Açıklama":"E-posta alan adı",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"R_emaildomain",
+    "Grup":"Email",
+    "Açıklama":"E-posta alan adı",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C1",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C2",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C3",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C4",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C5",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C6",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C7",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C8",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C9",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C10",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C11",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C12",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C13",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"C14",
+    "Grup":"Counting",
+    "Açıklama":"Sayım tabanlı özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D1",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D2",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D3",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D4",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D5",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D6",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D7",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D8",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D9",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D10",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D11",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D12",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D13",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D14",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"D15",
+    "Grup":"Time Difference",
+    "Açıklama":"Zaman farkı özellikleri",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"M1",
+    "Grup":"Matching",
+    "Açıklama":"Eşleşme bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"M2",
+    "Grup":"Matching",
+    "Açıklama":"Eşleşme bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"M3",
+    "Grup":"Matching",
+    "Açıklama":"Eşleşme bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"M4",
+    "Grup":"Matching",
+    "Açıklama":"Eşleşme bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"M5",
+    "Grup":"Matching",
+    "Açıklama":"Eşleşme bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"M6",
+    "Grup":"Matching",
+    "Açıklama":"Eşleşme bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"M7",
+    "Grup":"Matching",
+    "Açıklama":"Eşleşme bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"M8",
+    "Grup":"Matching",
+    "Açıklama":"Eşleşme bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"M9",
+    "Grup":"Matching",
+    "Açıklama":"Eşleşme bilgileri",
+    "Python Veri Tipi (Örnek)":"str",
+    "İstatistiksel Tür":"Kategorik",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V1",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V2",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V3",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V4",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V5",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V6",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V7",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V8",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V9",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V10",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V11",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V12",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V13",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V14",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V15",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V16",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V17",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V18",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V19",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V20",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V21",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V22",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V23",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V24",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V25",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V26",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V27",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V28",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V29",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V30",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V31",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V32",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V33",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V34",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V35",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V36",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V37",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V38",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V39",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V40",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V41",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V42",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V43",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V44",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V45",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V46",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V47",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V48",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V49",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V50",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V51",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V52",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V53",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V54",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V55",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V56",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V57",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V58",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V59",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V60",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V61",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V62",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V63",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V64",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V65",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V66",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V67",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V68",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V69",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V70",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V71",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V72",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V73",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V74",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V75",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V76",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V77",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V78",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V79",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V80",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V81",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V82",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V83",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V84",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V85",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V86",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V87",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V88",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V89",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V90",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V91",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V92",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V93",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V94",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V95",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V96",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V97",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V98",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V99",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V100",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V101",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V102",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V103",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V104",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V105",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V106",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V107",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V108",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V109",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V110",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V111",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V112",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V113",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V114",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V115",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V116",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V117",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V118",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V119",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V120",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V121",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V122",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V123",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V124",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V125",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V126",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V127",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V128",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V129",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V130",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V131",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V132",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V133",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V134",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V135",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V136",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V137",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V138",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V139",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V140",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V141",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V142",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V143",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V144",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V145",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V146",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V147",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V148",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V149",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V150",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V151",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V152",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V153",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V154",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V155",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V156",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V157",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V158",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V159",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V160",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V161",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V162",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V163",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V164",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V165",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V166",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V167",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V168",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V169",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V170",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V171",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V172",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V173",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V174",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V175",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V176",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V177",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V178",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V179",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V180",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V181",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V182",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V183",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V184",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V185",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V186",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V187",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V188",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V189",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V190",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V191",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V192",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V193",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V194",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V195",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V196",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V197",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V198",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V199",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V200",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V201",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V202",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V203",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V204",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V205",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V206",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V207",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V208",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V209",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V210",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V211",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V212",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V213",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V214",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V215",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V216",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V217",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V218",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V219",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V220",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V221",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V222",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V223",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V224",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V225",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V226",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V227",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V228",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V229",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V230",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V231",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V232",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V233",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V234",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V235",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V236",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V237",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V238",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V239",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V240",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V241",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V242",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V243",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V244",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V245",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V246",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V247",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V248",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V249",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V250",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V251",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V252",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V253",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V254",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V255",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V256",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V257",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V258",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V259",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V260",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V261",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V262",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V263",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V264",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V265",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V266",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V267",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V268",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V269",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V270",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V271",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V272",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V273",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V274",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V275",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V276",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V277",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V278",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V279",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V280",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V281",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V282",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V283",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V284",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V285",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V286",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V287",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V288",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V289",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V290",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V291",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V292",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V293",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V294",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V295",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V296",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V297",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V298",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V299",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V300",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V301",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V302",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V303",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V304",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V305",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V306",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V307",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V308",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V309",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V310",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V311",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V312",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V313",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V314",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V315",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V316",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V317",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V318",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V319",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V320",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V321",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V322",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V323",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V324",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V325",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V326",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V327",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V328",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V329",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V330",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V331",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V332",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V333",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V334",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V335",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V336",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V337",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V338",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  },
+  {
+    "Sütun":"V339",
+    "Grup":"Vesta Features",
+    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Python Veri Tipi (Örnek)":"float64",
+    "İstatistiksel Tür":"Sayısal",
+    "Rol":"Aday öznitelik"
+  }
+]
