@@ -42,3 +42,27 @@
 | Vesta özelliklerinin anlamlarının varsayılmaması | Bilimsel doğruluğun korunması ve yanlış yorumlamanın önlenmesi. |
 | Veri sözlüğünün JSON formatında saklanması | Ekip üyeleri arasında ortak ve yeniden kullanılabilir dokümantasyon sağlanması. |
 | Temel deneylerde transaction tablosunun kullanılması önerisi | Proje önerisinde belirlenen kapsamın korunması ve işlem maliyetinin sınırlandırılması. |
+
+
+## 04 — Zamansal Veri Bölme ve Değerlendirme Tasarımı
+
+| Karar | Gerekçe |
+|---|---|
+| Kronolojik %80/%20 veri ayrımı | Gelecekteki işlemler üzerinde gerçekçi değerlendirme |
+| Aynı zaman değerlerinin ayrılmaması | Zamansal örtüşmenin önlenmesi |
+| 3 katlı genişleyen pencereli çapraz doğrulama | Zamansal tutarlılık ve işlem maliyetinin dengelenmesi |
+| Average Precision temel metriği | Sınıf dengesizliğine uygun değerlendirme |
+| Precision, Recall, F1 ve ROC-AUC | Model performansının farklı açılardan incelenmesi |
+| Ortalama ve standart sapma | Model performansının ve kararlılığının değerlendirilmesi |
+| Ortak Python fonksiyonları | Adil karşılaştırma ve yeniden üretilebilirlik |
+| n_jobs=1 | Bellek kullanımının kontrol altında tutulması |
+
+### Uygulama Kuralları
+
+- Nihai test kümesi model geliştirme sırasında kullanılmayacaktır.
+- Veri ön işleme ve öznitelik seçimi, çapraz doğrulamanın her eğitim katmanı içerisinde öğrenilecektir.
+- Tüm ekip üyeleri aynı zamansal veri ayrımını ve değerlendirme metriklerini kullanacaktır.
+- Hiperparametreler ve karar eşikleri yalnızca eğitim ve doğrulama sonuçlarına göre belirlenecektir.
+- Eğitim verilerinin satır sırası korunacaktır.
+- TransactionID model girişlerinden çıkarılacaktır.
+- TransactionDT değişkeninin model girdisi olarak kullanılması daha sonra değerlendirilecektir.
