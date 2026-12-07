@@ -66,3 +66,25 @@
 - Eğitim verilerinin satır sırası korunacaktır.
 - TransactionID model girişlerinden çıkarılacaktır.
 - TransactionDT değişkeninin model girdisi olarak kullanılması daha sonra değerlendirilecektir.
+
+
+## 05 — Keşifsel Veri Analizi (EDA)
+
+| Karar | Gerekçe |
+|---|---|
+| Analizlerin yalnızca eğitim kümesinde yapılması | Nihai test kümesinin bağımsızlığının korunması |
+| Yedi günlük zaman aralıklarının kullanılması | Dolandırıcılık oranındaki zamansal değişimlerin incelenmesi |
+| Parçalı veri okuma | Bellek kullanımının azaltılması |
+| Sınıflara göre eksik değer analizi | Eksiklik bilgisinin potansiyel katkısının değerlendirilmesi |
+| Logaritmik görselleştirme | Sağa çarpık işlem tutarı dağılımının daha anlaşılır gösterilmesi |
+| Kategorik frekans analizi | Nadir kategorilerin ve kodlama gereksinimlerinin belirlenmesi |
+| 20.000 kayıtlık korelasyon örneği | İşlem maliyetinin azaltılması |
+| Mutlak korelasyon eşiği: 0,95 | Güçlü doğrusal ilişkilerin belirlenmesi |
+| IQR tabanlı aykırı değer analizi | Sınıflar arasındaki aykırı değer farklılıklarının incelenmesi |
+| Aykırı değerlerin otomatik silinmemesi | Potansiyel dolandırıcılık bilgisinin korunması |
+
+### Sonuç
+
+EDA aşamasında ham veri üzerinde herhangi bir değer atama, öznitelik silme veya aykırı değer temizleme işlemi yapılmamıştır.
+
+Veri ön işleme ve öznitelik seçimi yöntemleri, zamansal çapraz doğrulamanın eğitim katmanlarında öğrenilecek ve doğrulama performansına göre değerlendirilecektir.
