@@ -88,3 +88,27 @@
 EDA aşamasında ham veri üzerinde herhangi bir değer atama, öznitelik silme veya aykırı değer temizleme işlemi yapılmamıştır.
 
 Veri ön işleme ve öznitelik seçimi yöntemleri, zamansal çapraz doğrulamanın eğitim katmanlarında öğrenilecek ve doğrulama performansına göre değerlendirilecektir.
+
+
+## 06 — Veri Ön İşleme
+
+| Karar | Gerekçe |
+|---|---|
+| 371 sayısal ve 20 kategorik öznitelik | Özniteliklerin anlamsal türlerine uygun işlenmesi |
+| TransactionDT'nin başlangıç modelinden çıkarılması | Ham zaman değerine doğrudan bağımlılığın önlenmesi |
+| Medyan değer ataması | Çarpık dağılımlara ve aykırı değerlere karşı dayanıklılık |
+| Eksik değer göstergeleri | Eksiklik bilgisinin korunması |
+| Kategorik sabit değer ataması | Eksik kategorilerin temsil edilmesi |
+| One-Hot Encoding | Kategoriler arasında yapay sıralama oluşturulmaması |
+| Minimum kategori frekansı: 20 | Yüksek kardinalitenin oluşturduğu maliyetin azaltılması |
+| İsteğe bağlı ölçeklendirme | Farklı model türlerine uygun ön işleme |
+| Float32 ve seyrek matris | Bellek maliyetinin azaltılması |
+| ColumnTransformer ve Pipeline | Tekrar kullanılabilirlik ve veri sızıntısının önlenmesi |
+
+### Doğrulama Sonuçları
+
+İlk zamansal doğrulama katmanında 118.108 eğitim ve 118.108 doğrulama kaydı başarıyla işlenmiştir.
+
+Ön işleme sonucunda 2.032 öznitelik elde edilmiş ve eğitim çıktı matrisinin bellek maliyeti %47,27 azaltılmıştır.
+
+Nihai test kümesi kullanılmamıştır. Ön işleme seçeneklerinin tahmin performansına etkisi model geliştirme aşamasında değerlendirilecektir.
