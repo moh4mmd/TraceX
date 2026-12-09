@@ -86,14 +86,10 @@ def get_time_series_folds(
 
 
 
-def load_training_data(
-    transaction_path,
-    train_ratio: float = 0.8
-):
-    """
-    Yalnızca eğitim verilerini yükler ve
-    öznitelikleri hedef değişkenden ayırır.
-    """
+def load_training_data(transaction_path, train_ratio=0.8):
+    """Model geliştirme için eğitim verisini yükler."""
+
+    from src.preprocessing import MODEL_DTYPES, MODEL_FEATURES
 
     metadata = pd.read_csv(
         transaction_path,
@@ -101,22 +97,27 @@ def load_training_data(
     )
 
     split_index = get_chronological_split_index(
-        metadata, train_ratio
+        metadata,
+        train_ratio=train_ratio
     )
 
     train_data = pd.read_csv(
         transaction_path,
-        nrows=split_index,
-        low_memory=False
+        usecols=MODEL_FEATURES + ["TransactionDT", "isFraud"],
+        dtype={
+            **MODEL_DTYPES,
+            "TransactionDT": "int64",
+            "isFraud": "int8"
+        },
+        nrows=split_index
     )
 
-    X_train = train_data.drop(
-        columns=["TransactionID", "isFraud"]
-    )
+    X = train_data.drop(columns=["isFraud"])
+    y = train_data["isFraud"]
 
-    y_train = train_data["isFraud"]
+    assert len(X) == len(y) == split_index
+    assert X.index.equals(y.index)
+    assert set(y.unique()) == {0, 1}
+    assert X["TransactionDT"].is_monotonic_increasing
 
-    assert X_train.index.equals(y_train.index)
-    assert len(X_train) == split_index
-
-    return X_train, y_train
+    return X, y
