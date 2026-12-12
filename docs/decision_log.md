@@ -112,3 +112,25 @@ Veri ön işleme ve öznitelik seçimi yöntemleri, zamansal çapraz doğrulaman
 Ön işleme sonucunda 2.032 öznitelik elde edilmiş ve eğitim çıktı matrisinin bellek maliyeti %47,27 azaltılmıştır.
 
 Nihai test kümesi kullanılmamıştır. Ön işleme seçeneklerinin tahmin performansına etkisi model geliştirme aşamasında değerlendirilecektir.
+
+
+## 07 — Öznitelik Seçimi
+
+| Karar | Gerekçe |
+|---|---|
+| Varyans eşiği: 0 | Sabit özniteliklerin çıkarılması |
+| Pearson korelasyon eşiği: 0,95 | Yüksek doğrusal ilişkilerin azaltılması |
+| Korelasyon örneklem büyüklüğü: 20.000 | Hesaplama maliyetinin azaltılması |
+| Korelasyon seçiminin sayısal özniteliklere uygulanması | Kategorik bilgilerin ve eksik değer göstergelerinin korunması |
+| ANOVA F-testi | Özniteliklerin hedef değişken ile ilişkilerinin değerlendirilmesi |
+| SelectPercentile: %50 | Denetimli boyut azaltmanın test edilmesi |
+| Yapılandırılabilir Pipeline | Farklı seçim yöntemlerinin karşılaştırılabilmesi |
+| Eğitim katmanına özel seçim | Veri sızıntısının önlenmesi |
+
+### Doğrulama Sonuçları
+
+İlk zamansal doğrulama katmanında 118.108 eğitim ve 118.108 doğrulama kaydı kullanılmıştır.
+
+Birleşik öznitelik seçimi ile öznitelik sayısı 2.032'den 962'ye düşürülmüş, %52,66 boyut azaltma ve %27,88 eğitim çıktı matrisi bellek tasarrufu sağlanmıştır.
+
+Nihai yöntem, sınıflandırma modellerinin doğrulama performansına göre belirlenecektir.
