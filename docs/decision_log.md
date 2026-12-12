@@ -134,3 +134,21 @@ Nihai test kümesi kullanılmamıştır. Ön işleme seçeneklerinin tahmin perf
 Birleşik öznitelik seçimi ile öznitelik sayısı 2.032'den 962'ye düşürülmüş, %52,66 boyut azaltma ve %27,88 eğitim çıktı matrisi bellek tasarrufu sağlanmıştır.
 
 Nihai yöntem, sınıflandırma modellerinin doğrulama performansına göre belirlenecektir.
+
+
+## 08 — Temel Karşılaştırma Modeli
+
+| Karar | Gerekçe |
+|---|---|
+| DummyClassifier (most_frequent) | Basit ve yorumlanabilir bir referans model oluşturulması |
+| Üç katmanlı zamansal çapraz doğrulama | Diğer modellerle adil karşılaştırma yapılması |
+| Average Precision | Dengesiz sınıf dağılımına uygun değerlendirme |
+| CSV formatında sonuç kaydı | Model karşılaştırmalarının tekrarlanabilirliği |
+
+### Sonuç
+
+Referans modelin Average Precision değeri 0,0389 ± 0,0011, ROC-AUC değeri ise 0,5000 olarak hesaplanmıştır.
+
+Precision, Recall ve F1-score değerleri sıfırdır.
+
+Nihai test kümesi kullanılmamıştır.
