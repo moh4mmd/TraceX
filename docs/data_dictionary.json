@@ -5,7 +5,10 @@
     "Açıklama":"Benzersiz işlem tanımlayıcısı",
     "Python Veri Tipi (Örnek)":"int64",
     "İstatistiksel Tür":"Tanımlayıcı",
-    "Rol":"Kimlik"
+    "Birim \/ Kategoriler":"Benzersiz kimlik",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Kimlik",
+    "Model Dışı Bırakılma Nedeni":"İşlem kimliği olduğu için model girdisi değildir."
   },
   {
     "Sütun":"isFraud",
@@ -13,7 +16,10 @@
     "Açıklama":"Dolandırıcılık sınıfı",
     "Python Veri Tipi (Örnek)":"int64",
     "İstatistiksel Tür":"İkili hedef",
-    "Rol":"Hedef"
+    "Birim \/ Kategoriler":"0: Normal, 1: Dolandırıcılık",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Hedef",
+    "Model Dışı Bırakılma Nedeni":"Hedef değişkendir; girdiye eklenmesi hedef sızıntısına neden olur."
   },
   {
     "Sütun":"TransactionDT",
@@ -21,7 +27,10 @@
     "Açıklama":"Referans zamana göre zaman farkı",
     "Python Veri Tipi (Örnek)":"int64",
     "İstatistiksel Tür":"Zamansal",
-    "Rol":"Zamansal ayrım \/ Aday öznitelik"
+    "Birim \/ Kategoriler":"Saniye (göreli zaman)",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Model dışı \/ EDA",
+    "Model Dışı Bırakılma Nedeni":"Ham zaman değişkeni model girdisinden çıkarılmıştır."
   },
   {
     "Sütun":"TransactionAmt",
@@ -29,79 +38,109 @@
     "Açıklama":"İşlem tutarı",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"USD",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"ProductCD",
     "Grup":"Product",
     "Açıklama":"Ürün kategorisi",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"C, H, R, S, W",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"card1",
     "Grup":"Card",
     "Açıklama":"Ödeme kartı bilgileri",
-    "Python Veri Tipi (Örnek)":"int64",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"12821 farklı kategori",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"card2",
     "Grup":"Card",
     "Açıklama":"Ödeme kartı bilgileri",
-    "Python Veri Tipi (Örnek)":"float64",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"500 farklı kategori",
+    "Eksik Değer (%)":1.5128,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"card3",
     "Grup":"Card",
     "Açıklama":"Ödeme kartı bilgileri",
-    "Python Veri Tipi (Örnek)":"float64",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"113 farklı kategori",
+    "Eksik Değer (%)":0.2614,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"card4",
     "Grup":"Card",
     "Açıklama":"Ödeme kartı bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"american express, discover, mastercard, visa",
+    "Eksik Değer (%)":0.2631,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"card5",
     "Grup":"Card",
     "Açıklama":"Ödeme kartı bilgileri",
-    "Python Veri Tipi (Örnek)":"float64",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"115 farklı kategori",
+    "Eksik Değer (%)":0.719,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"card6",
     "Grup":"Card",
     "Açıklama":"Ödeme kartı bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"charge card, credit, debit, debit or credit",
+    "Eksik Değer (%)":0.2625,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"addr1",
     "Grup":"Address",
     "Açıklama":"Adres bilgileri",
-    "Python Veri Tipi (Örnek)":"float64",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"304 farklı kategori",
+    "Eksik Değer (%)":11.1599,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"addr2",
     "Grup":"Address",
     "Açıklama":"Adres bilgileri",
-    "Python Veri Tipi (Örnek)":"float64",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"69 farklı kategori",
+    "Eksik Değer (%)":11.1599,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"dist1",
@@ -109,7 +148,10 @@
     "Açıklama":"Mesafe bilgileri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":59.692,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"dist2",
@@ -117,23 +159,32 @@
     "Açıklama":"Mesafe bilgileri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":93.6169,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"P_emaildomain",
     "Grup":"Email",
     "Açıklama":"E-posta alan adı",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"59 farklı kategori",
+    "Eksik Değer (%)":16.0004,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"R_emaildomain",
     "Grup":"Email",
     "Açıklama":"E-posta alan adı",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"60 farklı kategori",
+    "Eksik Değer (%)":76.6747,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C1",
@@ -141,7 +192,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C2",
@@ -149,7 +203,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C3",
@@ -157,7 +214,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C4",
@@ -165,7 +225,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C5",
@@ -173,7 +236,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C6",
@@ -181,7 +247,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C7",
@@ -189,7 +258,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C8",
@@ -197,7 +269,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C9",
@@ -205,7 +280,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C10",
@@ -213,7 +291,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C11",
@@ -221,7 +302,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C12",
@@ -229,7 +313,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C13",
@@ -237,7 +324,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"C14",
@@ -245,7 +335,10 @@
     "Açıklama":"Sayım tabanlı özellikler",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D1",
@@ -253,7 +346,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D2",
@@ -261,7 +357,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.5829,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D3",
@@ -269,7 +368,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":44.5764,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D4",
@@ -277,7 +379,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6386,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D5",
@@ -285,7 +390,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":52.5449,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D6",
@@ -293,7 +401,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":87.5631,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D7",
@@ -301,7 +412,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":93.4003,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D8",
@@ -309,7 +423,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":87.2725,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D9",
@@ -317,7 +434,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":87.2725,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D10",
@@ -325,7 +445,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8791,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D11",
@@ -333,7 +456,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D12",
@@ -341,7 +467,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":89.0031,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D13",
@@ -349,7 +478,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":89.4715,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D14",
@@ -357,7 +489,10 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":89.4283,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"D15",
@@ -365,2790 +500,3837 @@
     "Açıklama":"Zaman farkı özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1069,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"M1",
     "Grup":"Matching",
     "Açıklama":"Eşleşme bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"F, T",
+    "Eksik Değer (%)":45.9579,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"M2",
     "Grup":"Matching",
     "Açıklama":"Eşleşme bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"F, T",
+    "Eksik Değer (%)":45.9579,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"M3",
     "Grup":"Matching",
     "Açıklama":"Eşleşme bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"F, T",
+    "Eksik Değer (%)":45.9579,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"M4",
     "Grup":"Matching",
     "Açıklama":"Eşleşme bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"M0, M1, M2",
+    "Eksik Değer (%)":47.6054,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"M5",
     "Grup":"Matching",
     "Açıklama":"Eşleşme bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"F, T",
+    "Eksik Değer (%)":59.3391,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"M6",
     "Grup":"Matching",
     "Açıklama":"Eşleşme bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"F, T",
+    "Eksik Değer (%)":28.7432,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"M7",
     "Grup":"Matching",
     "Açıklama":"Eşleşme bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"F, T",
+    "Eksik Değer (%)":58.702,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"M8",
     "Grup":"Matching",
     "Açıklama":"Eşleşme bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"F, T",
+    "Eksik Değer (%)":58.6999,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"M9",
     "Grup":"Matching",
     "Açıklama":"Eşleşme bilgileri",
-    "Python Veri Tipi (Örnek)":"str",
+    "Python Veri Tipi (Örnek)":"string",
     "İstatistiksel Tür":"Kategorik",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"F, T",
+    "Eksik Değer (%)":58.6999,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V1",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V2",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V3",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V4",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V5",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V6",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V7",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V8",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V9",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V10",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V11",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":47.3444,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V12",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V13",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V14",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V15",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V16",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V17",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V18",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V19",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V20",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V21",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V22",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V23",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V24",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V25",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V26",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V27",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V28",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V29",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V30",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V31",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V32",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V33",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V34",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":12.8874,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V35",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V36",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V37",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V38",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V39",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V40",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V41",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V42",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V43",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V44",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V45",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V46",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V47",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V48",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V49",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V50",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V51",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V52",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":28.6467,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V53",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V54",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V55",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V56",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V57",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V58",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V59",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V60",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V61",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V62",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V63",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V64",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V65",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V66",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V67",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V68",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V69",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V70",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V71",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V72",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V73",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V74",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":13.0789,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V75",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V76",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V77",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V78",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V79",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V80",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V81",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V82",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V83",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V84",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V85",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V86",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V87",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V88",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V89",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V90",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V91",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V92",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V93",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V94",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":15.1152,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V95",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V96",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V97",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V98",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V99",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V100",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V101",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V102",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V103",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V104",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V105",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V106",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V107",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V108",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V109",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V110",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V111",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V112",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V113",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V114",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V115",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V116",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V117",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V118",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V119",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V120",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V121",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V122",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V123",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V124",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V125",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V126",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V127",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V128",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V129",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V130",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V131",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V132",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V133",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V134",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V135",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V136",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V137",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0523,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V138",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V139",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V140",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V141",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V142",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V143",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V144",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V145",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V146",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V147",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V148",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V149",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V150",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V151",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V152",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V153",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V154",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V155",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V156",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V157",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V158",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V159",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V160",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V161",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V162",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V163",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0994,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V164",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V165",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V166",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0983,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V167",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V168",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V169",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V170",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V171",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V172",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V173",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V174",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V175",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V176",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V177",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V178",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V179",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V180",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V181",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V182",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V183",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V184",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V185",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V186",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V187",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V188",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V189",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V190",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V191",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V192",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V193",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V194",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V195",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V196",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V197",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V198",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V199",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V200",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V201",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V202",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V203",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V204",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V205",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V206",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V207",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V208",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V209",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V210",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2577,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V211",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V212",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V213",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V214",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V215",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V216",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":76.2893,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V217",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V218",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V219",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V220",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V221",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V222",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V223",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V224",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V225",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V226",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V227",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V228",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V229",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V230",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V231",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V232",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V233",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V234",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V235",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V236",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V237",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V238",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V239",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V240",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V241",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V242",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V243",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V244",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V245",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V246",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V247",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V248",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V249",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V250",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V251",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V252",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V253",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V254",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V255",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V256",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V257",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V258",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V259",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V260",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V261",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V262",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V263",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V264",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V265",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V266",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V267",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V268",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V269",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V270",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V271",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V272",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":75.991,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V273",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V274",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V275",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V276",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V277",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V278",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":77.8521,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V279",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V280",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V281",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V282",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V283",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V284",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V285",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V286",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V287",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V288",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V289",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V290",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V291",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V292",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V293",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V294",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V295",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V296",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V297",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V298",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V299",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V300",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V301",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V302",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V303",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V304",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V305",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V306",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V307",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V308",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V309",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V310",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V311",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V312",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V313",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V314",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V315",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.2189,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V316",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V317",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V318",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V319",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V320",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V321",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":0.0017,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V322",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V323",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V324",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V325",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V326",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V327",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V328",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V329",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V330",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V331",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V332",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V333",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V334",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V335",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V336",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V337",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V338",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   },
   {
     "Sütun":"V339",
     "Grup":"Vesta Features",
-    "Açıklama":"Vesta tarafından türetilen özellikler",
+    "Açıklama":"Anonimleştirilmiş Vesta özellikleri",
     "Python Veri Tipi (Örnek)":"float64",
     "İstatistiksel Tür":"Sayısal",
-    "Rol":"Aday öznitelik"
+    "Birim \/ Kategoriler":"Belirtilmemiş",
+    "Eksik Değer (%)":86.0308,
+    "Rol":"Aday öznitelik",
+    "Model Dışı Bırakılma Nedeni":"—"
   }
 ]

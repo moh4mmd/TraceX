@@ -8,6 +8,7 @@ from sklearn.preprocessing import (
     StandardScaler,
     RobustScaler
 )
+import pandas as pd
 
 
 # Sayısal öznitelikler
@@ -42,6 +43,47 @@ MODEL_DTYPES = {
     **{col: "float32" for col in NUMERICAL_FEATURES},
     **{col: "string" for col in CATEGORICAL_FEATURES}
 }
+
+# Ham veriden türetilen ortak öznitelikler
+ENGINEERED_FEATURES = [
+    "TransactionAmt_log",
+    "MissingFeatureCount"
+]
+
+ALL_NUMERICAL_FEATURES = (
+    NUMERICAL_FEATURES + ENGINEERED_FEATURES
+)
+
+
+def add_engineered_features(X):
+    """Ham model özniteliklerinden yeni öznitelikler üretir."""
+
+    amount = X["TransactionAmt"]
+
+    engineered = pd.DataFrame({
+        "TransactionAmt_log": np.log1p(
+            amount.where(amount >= 0)
+        ).astype(np.float32),
+
+        "MissingFeatureCount": (
+            X[MODEL_FEATURES].isna()
+            .sum(axis=1)
+            .astype(np.float32)
+        )
+    }, index=X.index)
+
+    return pd.concat(
+        [X, engineered],
+        axis=1,
+        copy=False
+    )
+
+
+def engineered_feature_names(transformer, input_features):
+    return np.asarray(
+        list(input_features) + ENGINEERED_FEATURES,
+        dtype=object
+    )
 
 
 def build_numerical_imputer(add_indicator=True):
@@ -168,13 +210,13 @@ def build_numerical_pipeline(
 
 
 def build_preprocessor(
-    scaling="none",
+    scaling="standard",
     add_indicator=True,
     min_frequency=20
 ):
-    """Ortak veri ön işleme bileşenini oluşturur."""
+    """Ortak öznitelik mühendisliği ve ön işleme Pipeline'ı."""
 
-    return ColumnTransformer(
+    column_transformer = ColumnTransformer(
         transformers=[
             (
                 "num",
@@ -182,7 +224,7 @@ def build_preprocessor(
                     scaling=scaling,
                     add_indicator=add_indicator
                 ),
-                NUMERICAL_FEATURES
+                ALL_NUMERICAL_FEATURES
             ),
             (
                 "cat",
@@ -196,3 +238,14 @@ def build_preprocessor(
         sparse_threshold=1.0,
         n_jobs=1
     )
+
+    return Pipeline([
+        (
+            "feature_engineering",
+            FunctionTransformer(
+                add_engineered_features,
+                feature_names_out=engineered_feature_names
+            )
+        ),
+        ("column_transformer", column_transformer)
+    ])
