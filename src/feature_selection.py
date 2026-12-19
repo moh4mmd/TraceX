@@ -1,9 +1,12 @@
 
+from sklearn.feature_selection import SelectFromModel
+from sklearn.linear_model import LogisticRegression
+from sklearn.ensemble import ExtraTreesClassifier
+from sklearn import __version__ as sklearn_version
+from packaging.version import Version
 import numpy as np
-
 from scipy.sparse import issparse
 from sklearn.base import BaseEstimator
-
 from sklearn.feature_selection import (
     VarianceThreshold,
     SelectorMixin,
@@ -198,4 +201,76 @@ def build_feature_pipeline(
         ("correlation", correlation),
         ("variance", variance),
         ("supervised", supervised)
+    ])
+def build_selection_pipeline(
+    method="none",
+    percentile=50,
+    random_state=42
+):
+    """Ortak ön işleme ve üyeye özgü öznitelik seçimi."""
+
+    variance = "passthrough"
+
+    if method == "none":
+        selector = "passthrough"
+
+    elif method == "anova":
+        variance = build_variance_selector(
+            threshold=0.0
+        )
+
+        selector = build_supervised_selector(
+            percentile=percentile
+        )
+
+    elif method == "l1":
+
+        l1_options = (
+            {"l1_ratio": 1.0}
+            if Version(sklearn_version) >= Version("1.8")
+            else {"penalty": "l1"}
+        )
+
+        selector = SelectFromModel(
+            estimator=LogisticRegression(
+                **l1_options,
+                solver="liblinear",
+                C=0.1,
+                class_weight="balanced",
+                random_state=random_state,
+                max_iter=1000
+            ),
+            threshold=1e-5
+        )
+
+    elif method == "tree":
+
+        selector = SelectFromModel(
+            estimator=ExtraTreesClassifier(
+                n_estimators=50,
+                max_depth=12,
+                max_features="sqrt",
+                class_weight="balanced",
+                random_state=random_state,
+                n_jobs=1
+            ),
+            threshold="mean"
+        )
+
+    else:
+        raise ValueError(
+            f"Geçersiz seçim yöntemi: {method}"
+        )
+
+    return Pipeline([
+        (
+            "preprocessing",
+            build_preprocessor(
+                scaling="standard",
+                add_indicator=True,
+                min_frequency=20
+            )
+        ),
+        ("variance", variance),
+        ("selection", selector)
     ])
