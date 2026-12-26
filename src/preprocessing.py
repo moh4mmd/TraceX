@@ -72,11 +72,7 @@ def add_engineered_features(X):
         )
     }, index=X.index)
 
-    return pd.concat(
-        [X, engineered],
-        axis=1,
-        copy=False
-    )
+    return pd.concat([X, engineered],axis=1)
 
 
 def engineered_feature_names(transformer, input_features):
