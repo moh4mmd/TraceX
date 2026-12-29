@@ -42,7 +42,7 @@ tabidir. Ham veri dosyaları bu depoda paylaşılmamaktadır.
 ## 4. Ortak Veri Hazırlama
 
 Tüm ekip üyeleri aşağıdaki ortak veri hazırlama
-prosedürünü kullanacaktır:
+prosedürünü kullandı.
 
 - Sayısal eksik değerlerde medyan ataması
 - Eksik değer göstergeleri
@@ -73,13 +73,13 @@ girdilerine dahil edilmemektedir.
 | Roula Haji | ANOVA F-test |
 
 Tüm işlenmiş özniteliklerin kullanıldığı küme,
-ortak referans olarak korunacaktır.
+ortak referans olarak korundu.
 
 Aktif modelleme çalışmalarında
-`build_selection_pipeline()` kullanılacaktır.
+`build_selection_pipeline()` kullanıldı.
 
 Ön işleme ve öznitelik seçimi, veri sızıntısını önlemek
-amacıyla çapraz doğrulama Pipeline'ı içerisinde uygulanacaktır.
+amacıyla çapraz doğrulama Pipeline'ı içerisinde uygulandı.
 
 ## 6. Ortak Değerlendirme Protokolü
 
@@ -95,11 +95,11 @@ amacıyla çapraz doğrulama Pipeline'ı içerisinde uygulanacaktır.
 | Birincil metrik | Average Precision |
 
 Tüm ekip üyeleri aynı eğitim/test ayrımını ve
-aynı çapraz doğrulama katmanlarını kullanacaktır.
+aynı çapraz doğrulama katmanlarını kullandı.
 
 Sınıf dengesizliği, model geliştirme sırasında
 eğitim katmanları içerisinde class_weight yaklaşımı
-ile ele alınacaktır.
+ile ele alındı.
 
 Ortak değerlendirme metrikleri:
 
@@ -109,18 +109,17 @@ Ortak değerlendirme metrikleri:
 - F1-Score
 
 Çapraz doğrulama sonuçları ortalama ve standart
-sapma olarak raporlanacaktır.
+sapma olarak raporlandı.
 
-Hiperparametre seçimi yalnızca eğitim kümesi üzerinde
-gerçekleştirilecektir. Nihai test kümesi, model seçimi
-tamamlandıktan sonra seçilen nihai modellerin
-değerlendirilmesi amacıyla kullanılacaktır.
+Hiperparametre seçimi yalnızca eğitim bölümünde yapıldı.
+Nihai test puanları seçilen tek model içindir. Diğer
+adayların puanları çapraz doğrulama sonuçlarıdır.
 
-## 7. Modelleme Planı
+## 7. Karşılaştırılan Modeller
 
 Her ekip üyesi aşağıdaki modelleri kendi öznitelik
 seçim yaklaşımı ve ortak referans kümesi ile
-karşılaştıracaktır.
+karşılaştırdı.
 
 ### Temel Modeller
 
@@ -145,6 +144,8 @@ Average Precision değeri: 0,034989.
 - `src/data_split.py`: Ortak veri bölme işlemleri
 - `src/preprocessing.py`: Öznitelik mühendisliği ve ön işleme
 - `src/feature_selection.py`: Ortak ve bireysel seçim yöntemleri
+- `src/modeling.py` — ortak model ayarları ve Pipeline
+- `figures/` — doğrulama grafikleri ve test hata matrisi
 - `src/evaluation.py`: Ortak değerlendirme metrikleri
 - `docs/data_dictionary.json`: Veri sözlüğü
 - `results/`: Özet deney ve değerlendirme sonuçları
@@ -167,8 +168,18 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Geliştirme sırasında kullanılan Notebook kayıtlarında
-Python 3.14.4 sürümü bulunmaktadır.
+Yerel geliştirmede Python 3.14 ve Colab deneylerinde Python 3.13 kullanıldı.
+Son deneyin paket sürümleri `results/fast13/protocol.json` içindedir.
+Ortak kodun testlerini proje kökünden çalıştırabilirsiniz.
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+**Kayıtlı sonuçları incelemek için** 12 ve 13 numaralı defterleri
+açın. 13 numaralı defter sonuç dosyalarını okur ve doğrular.
+Ham veri veya yeniden eğitim gerektirmez. Aşağıdaki veri
+kurulumu ham veriyle çalışacak adımlar içindir.
 
 Kaggle üzerinden `train_transaction.csv` dosyasını
 indirin ve aşağıdaki konuma yerleştirin:
@@ -188,6 +199,21 @@ Notebook dosyalarını numara sırasına göre çalıştırın:
 4. Öznitelik mühendisliği ve veri ön işleme
 5. Öznitelik seçimi
 6. Ortak değerlendirme ve DummyClassifier
+7. Modelleme altyapısı, pilot eğitim ve bellek kontrolleri
+8. Dört sınıflandırıcının öznitelik seçimsiz sonuçları
+9. Extra Trees önemine göre seçim
+10. L1 düzenlemesiyle seçim
+11. ANOVA F testiyle seçim
+12. Yöntemlerin karşılaştırılması ve adayların belirlenmesi
+13. Sınırlı hiperparametre taraması ve nihai test sonuçlarının doğrulanması
+
+13 numaralı defter varsayılan ayarda kayıtlı sonuçları okur.
+Bağımsız bir Colab oturumunda yalnızca çapraz doğrulamayı
+yeniden üretmek için özgün veriyi
+`MyDrive/TraceX_FET445/data/raw/train_transaction.csv` konumuna
+koyup `REPEAT_CV = True` seçeneğini kullanın. Çıktılar
+`results/fast13_reproduction` dizinine yazılır. Nihai test
+tamamlandığı için test yordamı yeniden çağrılmaz.
 
 ## 10. Ekip ve Görev Dağılımı
 
@@ -197,18 +223,24 @@ Notebook dosyalarını numara sırasına göre çalıştırın:
 | Raha Alhussain | Veri ön işleme | L1 Regularization |
 | Roula Haji | Öznitelik seçimi | ANOVA F-test |
 
-Her ekip üyesi dört sınıflandırma modelini geliştirecek,
-değerlendirecek ve sonuçlarını raporlayacaktır.
+## 11. Sonuçlar ve sınırlılıklar
 
-Bireysel katkılar final raporunda gerçekleştirilen
-fiili çalışmalara göre belirtilecektir.
+Ön karşılaştırmada L1 ve Random Forest en yüksek ortalama
+AP değerini elde etti (0,550449). Eğitim bütçesi nedeniyle
+kısa taramada ANOVA ve 16 ağaçlı Random Forest kullanıldı.
+İki derinliğin üçer kattaki sonuçları `results/fast13/cv.csv`
+dosyasındadır. Derinlik 14 her üç katta derinlik 10’u geçti.
+Nihai model 472.432 eğitim kaydında yeniden öğrenildi.
 
-## 11. Proje Durumu ve Sınırlılıklar
+| Değerlendirme | AP | Precision | Recall | F1 |
+|---|---:|---:|---:|---:|
+| Çapraz doğrulama ortalaması | 0,547607 | 0,213241 | 0,723472 | 0,329373 |
+| Ayrılmış test | 0,558844 | 0,205314 | 0,747883 | 0,322181 |
 
-Ortak veri hazırlama ve değerlendirme altyapısı tamamlanmıştır.
-
-Bireysel model geliştirme çalışmaları bir sonraki aşamada
-gerçekleştirilecektir.
+118.108 test işleminde 3.091 dolandırıcılık yakalandı,
+1.042 vaka gözden kaçtı ve 11.964 yanlış alarm oluştu.
+[Hata matrisi ve öznitelik önemleri](figures/fast13/test.png)
+ile [test tablosu](results/fast13/test.csv) bu sonuçları özetler.
 
 Proje önerisindeki kronolojik veri ayrımı, güncellenen
 değerlendirme ölçütlerine uyum amacıyla tabakalı veri

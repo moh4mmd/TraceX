@@ -1,0 +1,42 @@
+{
+  "data": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642",
+  "shape": [
+    472432,
+    392
+  ],
+  "positive": 16530,
+  "source": {
+    "data_split": "371edfa6dbd0001c26623db02e6170405e0a362c209b2df9bc3f59c30da3c5e6",
+    "feature_selection": "fd30bfc31a8c82dfb975c6d0284cbc97d4dcdd9afe0af4c80b2c2e56f1439d4e",
+    "preprocessing": "8cf206d0312f452e75ef229cee0ad3460443293c9783671cb3dd81950f52e795",
+    "modeling": "3566bcd2898b9bcfccaf9a629148942bb1fab510ec0e21aec80b93de08d38e26"
+  },
+  "versions": [
+    "2.5.5",
+    "3.1.2",
+    "1.18.1",
+    "1.9.1",
+    "1.6.0"
+  ],
+  "methods": [
+    "anova"
+  ],
+  "depth": [
+    10,
+    14
+  ],
+  "trees": 16,
+  "leaf": [
+    5
+  ],
+  "counts": {
+    "anova": [
+      1587,
+      1583,
+      1599
+    ]
+  },
+  "seed": 42,
+  "folds": 3,
+  "reference": "e6228fc87296f6fdf8b97132ad602d202255e33a"
+}
