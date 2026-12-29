@@ -207,13 +207,13 @@ Notebook dosyalarını numara sırasına göre çalıştırın:
 12. Yöntemlerin karşılaştırılması ve adayların belirlenmesi
 13. Sınırlı hiperparametre taraması ve nihai test sonuçlarının doğrulanması
 
-Numaralı inceleme sırası 13’te biter. `notebooks/TraceX_13_Fast.ipynb`
-aynı deneyin Google Colab çalıştırma kodudur. Normal inceleme
-sırasında çalıştırmayın. Çapraz doğrulamayı bağımsız bir çalışma
-alanında yeniden üretmek için veri dosyasını
-`MyDrive/TraceX_FET445/data/raw/train_transaction.csv` yoluna koyun
-ve `FINAL_TEST = False` bırakın. Nihai test zaten tamamlandı.
-Kayıtlı `results/fast13/holdout.json` dosyasını koruyun.
+13 numaralı defter varsayılan ayarda kayıtlı sonuçları okur.
+Bağımsız bir Colab oturumunda yalnızca çapraz doğrulamayı
+yeniden üretmek için özgün veriyi
+`MyDrive/TraceX_FET445/data/raw/train_transaction.csv` konumuna
+koyup `REPEAT_CV = True` seçeneğini kullanın. Çıktılar
+`results/fast13_reproduction` dizinine yazılır. Nihai test
+tamamlandığı için test yordamı yeniden çağrılmaz.
 
 ## 10. Ekip ve Görev Dağılımı
 
