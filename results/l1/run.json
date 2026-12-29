@@ -1,0 +1,24 @@
+{
+  "commit": "e6228fc87296f6fdf8b97132ad602d202255e33a",
+  "id": "d7e28ef8935b0d29435e",
+  "version": "l1-v1",
+  "implementation": "46d1c603e4c9c7eab67c59d6e0be02248f007a7c9e7a3f25690cf75bb741da7b",
+  "source": {
+    "data_split": "371edfa6dbd0001c26623db02e6170405e0a362c209b2df9bc3f59c30da3c5e6",
+    "feature_selection": "fd30bfc31a8c82dfb975c6d0284cbc97d4dcdd9afe0af4c80b2c2e56f1439d4e",
+    "preprocessing": "8cf206d0312f452e75ef229cee0ad3460443293c9783671cb3dd81950f52e795",
+    "evaluation": "0500baf5c7601b347092dc83089ab8ed47f8c07cde4024cc2250581de9388e8e",
+    "modeling": "3566bcd2898b9bcfccaf9a629148942bb1fab510ec0e21aec80b93de08d38e26"
+  },
+  "data": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642",
+  "versions": "2.5.5 3.1.2 1.18.1 1.9.1 1.6.0",
+  "shape": [
+    472432,
+    392
+  ],
+  "positive": 16530,
+  "seed": 42,
+  "folds": 3,
+  "environment": "Google Colab",
+  "records_sha256": "38fe942f496925ae3e070aeffa6985f0dfb65fbfb7f08c095d15e8558aa4565f"
+}
