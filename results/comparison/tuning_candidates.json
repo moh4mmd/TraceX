@@ -1,0 +1,59 @@
+{
+  "stage": "before_tuning",
+  "primary_metric": "average_precision",
+  "random_state": 42,
+  "folds": 3,
+  "n_train": 472432,
+  "n_positive": 16530,
+  "data_sha256": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642",
+  "cv_snapshot_sha256": "dcd3b688a1f775fe4aa5d3cf013237dcd0e97ab3df634a0ff20415d1c3887a88",
+  "test_evaluated": false,
+  "reference": {
+    "model": "random_forest",
+    "method": "none"
+  },
+  "candidates": [
+    {
+      "method": "l1",
+      "model": "random_forest",
+      "cv_ap_mean": 0.5504485427170966,
+      "cv_ap_std": 0.006961478482299917,
+      "ap_gap": 0.07061033975403201,
+      "delta_vs_reference": 0.02842592240966979,
+      "fit_minutes": 186.06354049135,
+      "feature_counts": [
+        1187,
+        1207,
+        1149
+      ]
+    },
+    {
+      "method": "tree",
+      "model": "random_forest",
+      "cv_ap_mean": 0.5455559644168281,
+      "cv_ap_std": 0.007225110892835005,
+      "ap_gap": 0.08627730507233212,
+      "delta_vs_reference": 0.023533344109401222,
+      "fit_minutes": 19.856479448766656,
+      "feature_counts": [
+        445,
+        432,
+        444
+      ]
+    },
+    {
+      "method": "anova",
+      "model": "random_forest",
+      "cv_ap_mean": 0.5394659986423088,
+      "cv_ap_std": 0.006192916556517256,
+      "ap_gap": 0.07176560284020667,
+      "delta_vs_reference": 0.017443378334881965,
+      "fit_minutes": 13.128371884399996,
+      "feature_counts": [
+        1587,
+        1583,
+        1599
+      ]
+    }
+  ]
+}

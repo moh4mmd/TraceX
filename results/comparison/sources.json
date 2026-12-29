@@ -1,0 +1,101 @@
+{
+  "protocol": {
+    "shape": [
+      472432,
+      392
+    ],
+    "positives": 16530,
+    "seed": 42,
+    "folds": 3,
+    "primary_metric": "average_precision",
+    "ddof": 0
+  },
+  "snapshot_sha256": "dcd3b688a1f775fe4aa5d3cf013237dcd0e97ab3df634a0ff20415d1c3887a88",
+  "input_sha256_lf": {
+    "results/baseline_cv_results.csv": "272281f83b3ec98a8cb36b42878d2e95f3185fcf9cbf500f2945151dde2c83f7",
+    "results/reference/random_forest_none_v1_472432_3fold_seed42.csv": "683800917a1baa006645570330c83b8f49c8053f111ff93f41efb7e7ebd37f37",
+    "results/reference/logistic_regression_none_v1_472432_3fold_seed42.csv": "7852e03f2bf76be215fd8849c3bad7033457437ef820289d1f8d1c63b3988c27",
+    "results/reference/decision_tree_none_v1_472432_3fold_seed42.csv": "cbcc48c553ef54fb330345f98688aa94c311f40fa8216f35a92109caf03e8e02",
+    "results/reference/extra_trees_none_v1_472432_3fold_seed42.csv": "e92f55f19befdc1c62ef4c1fec0c5d65f1aca9f3fa87814d9e7459923b68ead2",
+    "results/tree/cv_scores.csv": "6937ef119a4870962bc98f151c8d9561afc7b34467f4643c00d6fef2fc1ebf93",
+    "results/tree/run.json": "5f217d542624d1776c46c42aa0a2bc56e5a7abb4baed081314a86951ee90ba1e",
+    "results/l1/cv_scores.csv": "92686748dc601ec85a281da16c7a19393aa9998052e0aebce89e28a65f0b9738",
+    "results/l1/run.json": "dc96fcaaddbce8d4552e4f8442c0f3dd7023c83cacc681678855a3bb48e39249",
+    "results/anova/cv_scores.csv": "29fe7d937e1a7b950595e2f38a41f422b1a625df1d40fbd9de27abcb51473103",
+    "results/anova/run.json": "022289f26d0b77853e36859fcd34ab433e1bbf7cbb4271e8adac562ef3271f46"
+  },
+  "runs": {
+    "tree": {
+      "commit": "734a133529acf522464ca1cc7ab131d1c8807068",
+      "id": "9019315926fed0be2b10",
+      "version": "tree-v1",
+      "implementation": "08a75e57f41fcf017b3b072c10186cee23eb49c9822a92b8cf9000dd1de0bcea",
+      "source": {
+        "data_split": "371edfa6dbd0001c26623db02e6170405e0a362c209b2df9bc3f59c30da3c5e6",
+        "feature_selection": "fd30bfc31a8c82dfb975c6d0284cbc97d4dcdd9afe0af4c80b2c2e56f1439d4e",
+        "preprocessing": "8cf206d0312f452e75ef229cee0ad3460443293c9783671cb3dd81950f52e795",
+        "evaluation": "0500baf5c7601b347092dc83089ab8ed47f8c07cde4024cc2250581de9388e8e",
+        "modeling": "3566bcd2898b9bcfccaf9a629148942bb1fab510ec0e21aec80b93de08d38e26"
+      },
+      "data": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642",
+      "versions": "2.5.5 3.1.2 1.18.1 1.9.1 1.6.0",
+      "shape": [
+        472432,
+        392
+      ],
+      "positive": 16530,
+      "seed": 42,
+      "folds": 3,
+      "environment": "Google Colab",
+      "records_sha256": "b272d0180e218717e2cdeca309ef560fe51fdac8b5d2f699c915162bee7ce3e6"
+    },
+    "l1": {
+      "commit": "e6228fc87296f6fdf8b97132ad602d202255e33a",
+      "id": "d7e28ef8935b0d29435e",
+      "version": "l1-v1",
+      "implementation": "46d1c603e4c9c7eab67c59d6e0be02248f007a7c9e7a3f25690cf75bb741da7b",
+      "source": {
+        "data_split": "371edfa6dbd0001c26623db02e6170405e0a362c209b2df9bc3f59c30da3c5e6",
+        "feature_selection": "fd30bfc31a8c82dfb975c6d0284cbc97d4dcdd9afe0af4c80b2c2e56f1439d4e",
+        "preprocessing": "8cf206d0312f452e75ef229cee0ad3460443293c9783671cb3dd81950f52e795",
+        "evaluation": "0500baf5c7601b347092dc83089ab8ed47f8c07cde4024cc2250581de9388e8e",
+        "modeling": "3566bcd2898b9bcfccaf9a629148942bb1fab510ec0e21aec80b93de08d38e26"
+      },
+      "data": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642",
+      "versions": "2.5.5 3.1.2 1.18.1 1.9.1 1.6.0",
+      "shape": [
+        472432,
+        392
+      ],
+      "positive": 16530,
+      "seed": 42,
+      "folds": 3,
+      "environment": "Google Colab",
+      "records_sha256": "38fe942f496925ae3e070aeffa6985f0dfb65fbfb7f08c095d15e8558aa4565f"
+    },
+    "anova": {
+      "commit": "e6228fc87296f6fdf8b97132ad602d202255e33a",
+      "id": "9107ab79815e7682d9ab",
+      "version": "anova-v1",
+      "implementation": "1cd488f03b19587bd750416ef187233eebd83e954fb9f609031cd50c85a13e36",
+      "source": {
+        "data_split": "371edfa6dbd0001c26623db02e6170405e0a362c209b2df9bc3f59c30da3c5e6",
+        "feature_selection": "fd30bfc31a8c82dfb975c6d0284cbc97d4dcdd9afe0af4c80b2c2e56f1439d4e",
+        "preprocessing": "8cf206d0312f452e75ef229cee0ad3460443293c9783671cb3dd81950f52e795",
+        "evaluation": "0500baf5c7601b347092dc83089ab8ed47f8c07cde4024cc2250581de9388e8e",
+        "modeling": "3566bcd2898b9bcfccaf9a629148942bb1fab510ec0e21aec80b93de08d38e26"
+      },
+      "data": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642",
+      "versions": "2.5.5 3.1.2 1.18.1 1.9.1 1.6.0",
+      "shape": [
+        472432,
+        392
+      ],
+      "positive": 16530,
+      "seed": 42,
+      "folds": 3,
+      "environment": "Google Colab",
+      "records_sha256": "f75350d78033565c547297e461fc6967855daaea5d084789a150c73f00fa09e8"
+    }
+  }
+}
