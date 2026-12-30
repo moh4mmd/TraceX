@@ -215,13 +215,23 @@ koyup `REPEAT_CV = True` seçeneğini kullanın. Çıktılar
 `results/fast13_reproduction` dizinine yazılır. Nihai test
 tamamlandığı için test yordamı yeniden çağrılmaz.
 
-## 10. Ekip ve Görev Dağılımı
+## 10. Ekip ve görev dağılımı
 
-| Ekip Üyesi | Sorumluluk Alanı | Bireysel Seçim Yöntemi |
+Ekip, üç öznitelik seçimi yöntemini aynı veri bölümleri, doğrulama katları ve
+ölçütlerle karşılaştırdı. Aşağıdaki tabloda defterler, dosya adında yer alan
+ekip üyesine göre gruplandırılmıştır. Numaralar ilgili defteri açar.
+
+| Ekip üyesi | Ortak çalışmaya katkısı | Bireysel öznitelik seçimi |
 |---|---|---|
-| Mohamad Ghannam | EDA ve ortak değerlendirme güncellemeleri | Extra Trees |
-| Raha Alhussain | Veri ön işleme | L1 Regularization |
-| Roula Haji | Öznitelik seçimi | ANOVA F-test |
+| Mohamad Ghannam | Veri tanıtımı, bölme ve keşifsel analiz ([1](notebooks/MohamadGhannam_22040301195_TraceX_FET445_1.ipynb), [2](notebooks/MohamadGhannam_22040301195_TraceX_FET445_2.ipynb), [3](notebooks/MohamadGhannam_22040301195_TraceX_FET445_3.ipynb)), modelleme ve referans sonuçları ([6](notebooks/MohamadGhannam_22040301195_TraceX_FET445_6.ipynb), [7](notebooks/MohamadGhannam_22040301195_TraceX_FET445_7.ipynb), [8](notebooks/MohamadGhannam_22040301195_TraceX_FET445_8.ipynb)), karşılaştırma ve nihai değerlendirme ([12](notebooks/MohamadGhannam_22040301195_TraceX_FET445_12.ipynb), [13](notebooks/MohamadGhannam_22040301195_TraceX_FET445_13.ipynb)) | [9](notebooks/MohamadGhannam_22040301195_TraceX_FET445_9.ipynb) · Extra Trees ile öznitelik önemi |
+| Raha Alhussain | Öznitelik türetme ve ortak ön işleme ([4](notebooks/RahaAlhussain_22040301004_TraceX_FET445_4.ipynb)) | [10](notebooks/RahaAlhussain_22040301004_TraceX_FET445_10.ipynb) · L1 düzenlemeli lojistik regresyon |
+| Roula Haji | Ortak öznitelik seçimi altyapısı ([5](notebooks/RoulaHaji_23040301004_TraceX_FET445_5.ipynb)) | [11](notebooks/RoulaHaji_23040301004_TraceX_FET445_11.ipynb) · ANOVA F testi |
+
+### Ortak ve bireysel çalışmalar
+
+- **1–8. defterler** üç deneyin ortak veri hazırlama ve değerlendirme adımlarını kapsar. Ekip, 8. defterdeki seçimsiz model sonuçlarını referans aldı.
+- **9–11. defterlerde** her üye kendi seçim yöntemiyle aynı dört sınıflandırıcıyı değerlendirdi. Böylece her yöntemin etkisi aynı modelin seçimsiz sonucuyla karşılaştırılabildi.
+- **12–13. defterler** üç üyenin sonuçlarını bir araya getirir. Ekip 12. defterde yöntemleri karşılaştırdı. 13. defter sınırlı ayar aramasını ve seçilen tek modelin test sonuçlarını gösterir.
 
 ## 11. Sonuçlar ve sınırlılıklar
 
