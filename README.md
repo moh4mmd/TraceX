@@ -4,6 +4,8 @@
 **Ekip Adı:** TraceX  
 **Proje Türü:** İkili Sınıflandırma
 
+[TraceX sunum videosunu YouTube’da izleyin (5:03)](https://youtu.be/ORe5iD_Ujz0)
+
 ## 1. Proje Amacı
 
 Bu projede IEEE-CIS Fraud Detection veri seti kullanılarak
